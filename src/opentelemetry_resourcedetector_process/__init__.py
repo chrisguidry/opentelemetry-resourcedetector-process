@@ -3,7 +3,7 @@ from importlib.metadata import version
 from typing import Dict, Union
 
 from opentelemetry.sdk.resources import Resource, ResourceDetector
-from opentelemetry.semconv._incubating.attributes.process_attributes import (  # pyright: ignore[reportMissingTypeStubs]
+from opentelemetry.semconv._incubating.attributes.process_attributes import (
     PROCESS_COMMAND,
     PROCESS_COMMAND_ARGS,
     PROCESS_COMMAND_LINE,
